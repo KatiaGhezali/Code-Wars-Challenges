@@ -2,7 +2,7 @@
 
 Successfully completed the CodeWars checkpoint and achieved the required **300 points** by solving coding challenges covering JavaScript fundamentals, problem-solving, algorithms, and data structures.
 
-- **Total points earned:** 300
+- **Total points earned:** 329
 - **Platform:** [CodeWars](https://www.codewars.com/)
 - **Status:** Completed
 
